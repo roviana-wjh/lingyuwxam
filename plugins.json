@@ -1,0 +1,22 @@
+{
+  "plugins": [
+    {
+      "name": "validator",
+      "enabled": true,
+      "priority": 10,
+      "timeout_ms": 1000
+    },
+    {
+      "name": "uppercase",
+      "enabled": true,
+      "priority": 20,
+      "timeout_ms": 1000
+    },
+    {
+      "name": "sensitive_filter",
+      "enabled": true,
+      "priority": 30,
+      "timeout_ms": 1000
+    }
+  ]
+}
